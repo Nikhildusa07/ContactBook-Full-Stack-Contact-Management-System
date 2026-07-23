@@ -1,0 +1,248 @@
+body{
+    background:#f5f7fb;
+    font-family:Arial, Helvetica, sans-serif;
+    transition:background .3s,color .3s;
+}
+
+a{
+    text-decoration:none;
+}
+
+.page-content{
+    padding:30px;
+    background:#f5f7fb;
+    transition:.3s;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    background:#ffffff;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+.form-select{
+    border-radius:10px;
+}
+
+/* Contact Card */
+
+.contact-card{
+    transition:.3s;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(13,110,253,.20);
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.contact-card p{
+    font-size:15px;
+    color:#555;
+}
+
+.contact-card h4{
+    color:#222;
+}
+
+.badge{
+    padding:8px 12px;
+    border-radius:30px;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:230px;
+    min-height:100vh;
+    background:#030303;
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar-logo{
+    text-align:center;
+    padding:20px 30px;
+    color:white;
+    background:linear-gradient(135deg,#0d6efd,#3b82f6);
+}
+
+.sidebar-menu{
+    display:flex;
+    flex-direction:column;
+    padding:20px 15px;
+    gap:10px;
+}
+
+.sidebar-link{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#d1d5db;
+    padding:12px 15px;
+    border-radius:12px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.sidebar-link:hover{
+    background:#374151;
+    color:white;
+}
+
+.active-link{
+    background:#0d6efd;
+    color:white !important;
+}
+
+.sidebar-footer{
+    padding:20px;
+}
+
+.sidebar-footer button{
+    border-radius:12px;
+}
+
+/* Dashboard */
+
+.dashboard-card{
+    transition:.3s;
+    border-radius:18px;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+/* ===========================
+        LIGHT THEME
+=========================== */
+
+body[data-bs-theme="light"]{
+    background:#f5f7fb;
+    color:#212529;
+}
+
+body[data-bs-theme="light"] .page-content{
+    background:#f5f7fb;
+}
+
+body[data-bs-theme="light"] h1,
+body[data-bs-theme="light"] h2,
+body[data-bs-theme="light"] h3,
+body[data-bs-theme="light"] h4,
+body[data-bs-theme="light"] h5,
+body[data-bs-theme="light"] h6,
+body[data-bs-theme="light"] p,
+body[data-bs-theme="light"] label,
+body[data-bs-theme="light"] td,
+body[data-bs-theme="light"] th{
+    color:#212529 !important;
+}
+
+body[data-bs-theme="light"] .card{
+    background:#ffffff;
+    color:#212529;
+}
+
+/* ===========================
+        DARK THEME
+=========================== */
+
+body[data-bs-theme="dark"]{
+    background:#121212;
+    color:#ffffff;
+}
+
+body[data-bs-theme="dark"] .page-content{
+    background:#121212;
+}
+
+body[data-bs-theme="dark"] .card{
+    background:#1f1f1f;
+    color:#ffffff;
+    box-shadow:0 8px 25px rgba(0,0,0,.45);
+}
+
+body[data-bs-theme="dark"] h1,
+body[data-bs-theme="dark"] h2,
+body[data-bs-theme="dark"] h3,
+body[data-bs-theme="dark"] h4,
+body[data-bs-theme="dark"] h5,
+body[data-bs-theme="dark"] h6,
+body[data-bs-theme="dark"] p,
+body[data-bs-theme="dark"] label,
+body[data-bs-theme="dark"] td,
+body[data-bs-theme="dark"] th{
+    color:#ffffff !important;
+}
+
+body[data-bs-theme="dark"] .text-muted{
+    color:#cfcfcf !important;
+}
+
+body[data-bs-theme="dark"] .table{
+    color:#ffffff;
+}
+
+body[data-bs-theme="dark"] .table-hover tbody tr:hover{
+    background:#2d2d2d;
+}
+
+body[data-bs-theme="dark"] .form-control,
+body[data-bs-theme="dark"] .form-select{
+    background:#2b2b2b;
+    color:#ffffff;
+    border-color:#444;
+}
+
+body[data-bs-theme="dark"] .form-control::placeholder{
+    color:#bcbcbc;
+}
+
+body[data-bs-theme="dark"] .form-control:focus,
+body[data-bs-theme="dark"] .form-select:focus{
+    background:#2b2b2b;
+    color:#ffffff;
+}
+
+body[data-bs-theme="dark"] .dropdown-menu{
+    background:#222;
+}
+
+body[data-bs-theme="dark"] .dropdown-item{
+    color:#ffffff;
+}
+
+body[data-bs-theme="dark"] .dropdown-item:hover{
+    background:#333;
+}
+
+body[data-bs-theme="dark"] .navbar{
+    box-shadow:0 3px 12px rgba(0,0,0,.5);
+}

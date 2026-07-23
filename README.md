@@ -223,7 +223,7 @@ Add screenshots of:
 **Nikhil Dusa**
 
 - GitHub: https://github.com/Nikhildusa07
-- LinkedIn: *(Add your LinkedIn profile link)*
+- LinkedIn: https://www.linkedin.com/in/nikhil-dusa-71089b1a7/
 
 ---
 
